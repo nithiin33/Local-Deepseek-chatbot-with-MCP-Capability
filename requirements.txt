@@ -1,0 +1,22 @@
+﻿# Core Dependencies
+ollama>=0.1.0
+
+# Database
+# SQLite3 is included in Python standard library
+
+# Web Interface (Optional)
+streamlit>=1.28.0
+
+# MCP Tools (Optional)
+requests>=2.31.0
+duckduckgo-search>=4.0.0
+
+# Voice Interface (Optional)
+openai-whisper>=20231117
+sounddevice>=0.4.6
+numpy>=1.24.0
+soundfile>=0.12.1
+TTS>=0.22.0
+
+# Additional utilities
+python-dateutil>=2.8.2
